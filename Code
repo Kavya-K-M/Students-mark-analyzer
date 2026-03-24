@@ -1,0 +1,22 @@
+# Student Result Application using Dictionary
+
+students = {}
+
+n = int(input("Enter number of students: "))
+
+for i in range(n):
+    name = input("Enter student name: ")
+    marks = int(input("Enter marks: "))
+    students[name] = marks
+
+print("\nStudent Details")
+for name in students:
+    print(name, ":", students[name])
+
+# Finding highest marks
+highest = max(students.values())
+
+for name in students:
+    if students[name] == highest:
+        print("\nTopper is:", name)
+        print("Marks:", highest)
